@@ -1,0 +1,2 @@
+* [PyTorch Challenge Day 1](https://github.com/MariiaDen/Pytorch-Challenges/wiki/PyTorch-Challenge-Day-1)
+* [PyTorch Challenge Day 2](https://github.com/MariiaDen/Pytorch-Challenges/wiki/PyTorch-Challenge-Day-2)
