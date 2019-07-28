@@ -1,8 +1,9 @@
 **Task:**
 
 Compute a matrix multiplication of matrix X and Y.
-X = [[1, 2], [3, 4]]
-Y = [[5, 6], [7, 8]]
+
+    X = [[1, 2], [3, 4]]
+    Y = [[5, 6], [7, 8]]
 
 **Expected output:**
    
