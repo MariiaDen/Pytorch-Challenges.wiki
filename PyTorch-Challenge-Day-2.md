@@ -1,5 +1,3 @@
-## PyTorch Challenge Day 2
-
 **Task:**
 
 Create a 5-by-5 2-D tensor with ones on the secondary diagonal and zeros elsewhere.
