@@ -1,5 +1,3 @@
-## PyTorch Challenge Day 1 
-
 **Task:**
 
 Construct a matrix of size [3,4], filled with zeros and of data type `long`
